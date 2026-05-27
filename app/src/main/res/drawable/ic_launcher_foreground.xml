@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Calendar Binder Clips/Rings -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M34,20 L38,20 L38,28 L34,28 Z M70,20 L74,20 L74,28 L70,28 Z" />
+
+    <!-- Base Calendar Plate -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,24 H80 C82.2,24 84,25.8 84,28 V76 C84,78.2 82.2,80 80,80 H28 C25.8,80 24,78.2 24,76 V28 C24,25.8 25.8,24 28,24 Z" />
+
+    <!-- Red Header Banner of the Calendar -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M24,28 V40 H84 V28 C84,25.8 82.2,24 80,24 H28 C25.8,24 24,25.8 24,28 Z" />
+
+    <!-- Calendar Grid Cells/Days -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M32,46 H40 V52 H32 Z M48,46 H56 V52 H48 Z M64,46 H72 V52 H64 Z M32,58 H40 V64 H32 Z M48,58 H56 V64 H48 Z M64,58 H72 V64 H64 Z" />
+
+    <!-- Embedded Golden Smart Alarm Clock Badge -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M68,52 C59.7,52 53,58.7 53,67 C53,75.3 59.7,82 68,82 C76.3,82 83,75.3 83,67 C83,58.7 76.3,52 68,52 Z" />
+
+    <!-- Clock dial surface -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,55 C61.4,55 56,60.4 56,67 C56,73.6 61.4,79 68,79 C74.6,79 80,73.6 80,67 C80,60.4 74.6,55 68,55 Z" />
+
+    <!-- Clock clockhands -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M67,59 H69 V68 H74 V70 H67 Z" />
+
+    <!-- Clock twin-bells -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M52,56 L56,52 L59,55 L55,59 Z M81,56 L77,52 L74,55 L78,59 Z" />
+
+</vector>
